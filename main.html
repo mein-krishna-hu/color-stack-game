@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color-matching-game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div class="game-wrapper">
+    <h1>🎨Color Match Stacker</h1>
+
+    <!-- The 4 bars (rods ) will go here -->
+    <div class="bars-container" id="barsContainer" >
+     <!-- Bar 0 -->
+       <div class="bar" data-index="0"></div>
+      <!-- Bar 1 -->
+       <div class="bar" data-index="1"></div>
+      <!-- Bar 2 -->
+       <div class="bar" data-index="2"></div>
+       <!-- bar 3 -->
+       <div class="bar" data-index="3"></div>
+    </div>
+    <!-- controls -->
+    <div class="controls">
+        <button id="resetBtn">🔁 New Game</button>
+    </div>
+    <div class="game-status" id="gameStatus">
+            Click a bar, then another to move top block
+    </div>
+ </div>
+ <script src="script.js"></script> 
+</body>
+
+</html>
